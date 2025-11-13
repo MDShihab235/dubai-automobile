@@ -1,0 +1,85 @@
+.technicians {
+  padding: 80px 0;
+  background: #f8f8f8;
+  text-align: center;
+}
+
+.technicians-label {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.technicians-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #1a1a1a;
+}
+
+.technicians-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.technician-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.technician-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.technician-image {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.technician-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.technician-card:hover .technician-image img {
+  transform: scale(1.1);
+}
+
+.technician-info {
+  padding: 25px 20px;
+}
+
+.technician-name {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #1a1a1a;
+}
+
+.technician-role {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .technicians-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .technicians-grid {
+    grid-template-columns: 1fr;
+  }
+}
